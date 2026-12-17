@@ -58,10 +58,10 @@ function Index() {
           <p className="mt-6 text-muted-foreground">
             <span className="link-quiet text-foreground">Luca Scalvinoni</span> è un UX e product
             designer e design engineer di Brescia, che porta i progetti dalla ricerca e dal design
-            dell'interfaccia fino a prototipi scritti in codice. Sta completando la laurea
-            magistrale in User Experience Design in NABA, dove ha concluso tutti gli esami a luglio
-            2026 e si laureerà a dicembre 2026, e nel frattempo ha co-fondato Recce Maps, una guida
-            digitale per chi segue i rally. Da aprile ad agosto 2026 è stato{" "}
+            dell'interfaccia fino a prototipi scritti in codice. A novembre 2026 ha conseguito con
+            il massimo dei voti la laurea magistrale in User Experience Design in NABA, e durante
+            gli studi ha co-fondato Recce Maps, una guida digitale per chi segue i rally. Da aprile
+            ad agosto 2026 è stato{" "}
             <span className="text-foreground">UX &amp; Product Consultant</span> per{" "}
             <span className="text-foreground">B4i</span>, il programma di accelerazione per startup
             dell'
@@ -92,10 +92,10 @@ function Index() {
           <p className="mt-6 text-muted-foreground">
             <span className="link-quiet text-foreground">Luca Scalvinoni</span> is a UX and product
             designer and design engineer based in Brescia, Italy, who takes his projects from
-            research and interface design through to prototypes written in code. He is completing an
-            MA in User Experience Design at NABA, where he finished all his exams in July 2026 and
-            will graduate in December 2026, and alongside his studies he co-founded Recce Maps, a
-            digital guide for rally spectators. From April to August 2026 he worked as{" "}
+            research and interface design through to prototypes written in code. In November 2026 he
+            graduated with top marks from the MA in User Experience Design at NABA, and during his
+            studies he co-founded Recce Maps, a digital guide for rally spectators. From April to
+            August 2026 he worked as{" "}
             <span className="text-foreground">UX &amp; Product Consultant</span> for{" "}
             <span className="text-foreground">B4i</span>, the startup accelerator of{" "}
             <a

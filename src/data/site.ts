@@ -429,6 +429,8 @@ export const projects: ProjectItem[] = [
   },
   {
     slug: "pclab",
+    // ponytail: oscurato per ora; togliere `hidden` per ripubblicarla
+    hidden: true,
     other: true,
     title: { it: "PCLab: redesign SEO del sito", en: "PCLab: SEO website redesign" },
     category: web,
@@ -1029,7 +1031,7 @@ export const updates: UpdateItem[] = [
       it: "Laurea magistrale in User Experience Design",
       en: "MA in User Experience Design",
     },
-    date: { it: "Ott 2024 — Dic 2026 (prevista)", en: "Oct 2024 — Dec 2026 (expected)" },
+    date: { it: "Ott 2024 — Nov 2026 · massimo dei voti", en: "Oct 2024 — Nov 2026 · top marks" },
     kind: { it: "Formazione", en: "Education" },
     venue: {
       it: "NABA, Nuova Accademia di Belle Arti, User Experience Design",
