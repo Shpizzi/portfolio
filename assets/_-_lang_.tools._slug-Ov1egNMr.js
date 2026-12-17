@@ -1,0 +1,1 @@
+import{n as e}from"./index-4Klp-lpZ.js";export{e as notFoundComponent};
